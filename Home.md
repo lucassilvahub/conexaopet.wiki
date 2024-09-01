@@ -1,5 +1,7 @@
+### O que é Conexão Pet?
 Conexão Pet é uma plataforma inovadora que conecta donos de pets a prestadores de serviços de forma prática e eficiente, inspirada pelo modelo de "uberização". Nosso objetivo é simplificar o cuidado com os pets, oferecendo uma ampla gama de serviços diretamente na palma da mão dos nossos clientes. Através de nossa tecnologia avançada, facilitamos a comunicação, transações e acompanhamentos entre donos de pets e prestadores de serviços, garantindo segurança, conveniência e transparência para ambas as partes.
 
+### Este respositório
 Para acessar todas as informações desse projeto navegue pela barra lateral para encontrar os documentos.
 Documentos presentes nesse repositório: 
 - Fluxo de Processos de Negócios

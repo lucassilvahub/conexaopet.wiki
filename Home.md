@@ -12,16 +12,18 @@ Para acessar todas as informações desse projeto navegue pela barra lateral par
 Documentos presentes nesse repositório: 
 - Fluxo de Processos de Negócios
 
+### PDF
+
+Um resumo das informações disponibilizadas neste repositório pode ser lido através desse documento: 
+
+[Conexão Pet.pdf](https://github.com/user-attachments/files/16830478/Conexao.Pet.pdf)
+
 ### Integrantes
 
 - Lucas Rebouças Silva R.A. 22.122.048-6
 - Victor Caldeira Iak R.A. 22.122.057-7
 - Vinícius Saidi de Araújo R.A. 22.122.064-3
 
-### PDF
 
-Um resumo das informações disponibilizadas nesse repositório pode ser lido através desse documento: 
-
-[Conexão Pet.pdf](https://github.com/user-attachments/files/16830478/Conexao.Pet.pdf)
 
 

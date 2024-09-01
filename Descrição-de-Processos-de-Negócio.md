@@ -1,3 +1,6 @@
+## Introdução
+Essas são as descrições dos principais processos de negócio da plataforma Conexão Pet, que visam proporcionar uma experiência de alta qualidade e confiabilidade para todos os usuários.
+
 ## 1. Cadastro de Usuários e Prestadores de Serviços
 
 Descrição:
@@ -62,6 +65,4 @@ Interações:
 
     Dono do Pet e Prestador de Serviços: Podem contatar o suporte através da plataforma para resolver problemas ou esclarecer dúvidas.
     Equipe de Suporte: Oferece assistência e soluções para garantir a satisfação dos clientes e o bom funcionamento da plataforma.
-
-## Essas são as descrições dos principais processos de negócio da plataforma Conexão Pet, que visam proporcionar uma experiência de alta qualidade e confiabilidade para todos os usuários.
 

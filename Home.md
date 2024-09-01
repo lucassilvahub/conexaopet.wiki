@@ -17,3 +17,11 @@ Documentos presentes nesse repositório:
 - Lucas Rebouças Silva R.A. 22.122.048-6
 - Victor Caldeira Iak R.A. 22.122.057-7
 - Vinícius Saidi de Araújo R.A. 22.122.064-3
+
+### PDF
+
+Um resumo das informações disponibilizadas nesse repositório pode ser lido através desse documento: 
+
+[Conexão Pet.pdf](https://github.com/user-attachments/files/16830478/Conexao.Pet.pdf)
+
+

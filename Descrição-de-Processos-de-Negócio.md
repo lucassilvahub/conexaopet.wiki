@@ -6,11 +6,11 @@ Essas são as descrições dos principais processos de negócio da plataforma Co
 Descrição:
 Registro inicial na plataforma para donos de pets e prestadores de serviços.
 
-Interações:
-
-    Dono do Pet: Fornece informações pessoais, endereço e detalhes dos pets (quantidade, tipo, raça, idade).
-    Prestador de Serviços: Fornece dados pessoais, certificações, documentos de verificação e detalhes dos serviços que pode oferecer.
-    Sistema da Plataforma: Registra e organiza todas as informações fornecidas, realiza autenticação e verificação de documentos dos prestadores, e aprova o cadastro, garantindo que todos sejam confiáveis e qualificados.
+| **Nome da Tarefa**                        | **Cadastro de Usuários e Prestadores de Serviços** |
+|-------------------------------------------|----------------------------------------------------|
+| **Dados de Entrada**                      | Dono do Pet: Informações pessoais, endereço, detalhes dos pets (quantidade, tipo, raça, idade).<br>Prestador de Serviços: Dados pessoais, certificações, documentos de verificação, detalhes dos serviços que pode oferecer. |
+| **Detalhamento da Tarefa**                | - O sistema registra e organiza todas as informações fornecidas.<br>- Realiza autenticação e verificação de documentos dos prestadores.<br>- Aprova o cadastro, garantindo que todos sejam confiáveis e qualificados. |
+| **Dados de Saída**                        | Dono do Pet: Cadastro do Dono do Pet confirmado.<br>Prestador de Serviços: Cadastro do Prestador de Serviços aprovado. |
 
 ## 2. Solicitação e Recebimento de Serviços
 
@@ -19,9 +19,11 @@ Processo pelo qual os donos de pets selecionam e agendam serviços, e os prestad
 
 Interações:
 
-    Dono do Pet: Acessa a plataforma para escolher o serviço desejado (banho, tosa, passeio, compra de ração, etc.), seleciona o(s) pet(s), agenda o serviço e realiza o pagamento diretamente no aplicativo.
-    Sistema da Plataforma: Recebe a solicitação, busca prestadores disponíveis na área do cliente e notifica os prestadores de serviços.
-    Prestador de Serviços: Recebe a notificação de uma nova solicitação, avalia os detalhes do serviço (como tipo de serviço, horário e localização), e decide se aceita ou recusa a solicitação com base na sua disponibilidade. O sistema atualiza o status da solicitação e notifica o dono do pet sobre a aceitação ou recusa.
+| **Nome da Tarefa**                        | **Solicitação e Recebimento de Serviços** |
+|-------------------------------------------|--------------------------------------------|
+| **Dados de Entrada**                      | Dono do Pet: Tipo de serviço desejado, seleção do(s) pet(s), agendamento do serviço, pagamento.<br>Prestador de Serviços: Notificação de nova solicitação, detalhes do serviço (tipo, horário, localização). |
+| **Detalhamento da Tarefa**                | - O sistema recebe a solicitação do dono do pet.<br>- Busca prestadores disponíveis na área do cliente.<br>- Notifica os prestadores de serviços.<br>- O prestador avalia a solicitação e decide aceitar ou recusar com base na disponibilidade.<br>- O sistema atualiza o status da solicitação e notifica o dono do pet. |
+| **Dados de Saída**                        | Solicitação enviada aos prestadores e status da solicitação atualizado. |
 
 ## 3. Execução e Acompanhamento do Serviço
 
@@ -30,9 +32,11 @@ Envolve a realização dos serviços solicitados pelos donos de pets e o acompan
 
 Interações:
 
-    Prestador de Serviços: Executa o serviço conforme o agendamento (banho, tosa, passeio, entrega de ração, etc.) e mantém o sistema atualizado sobre o progresso e a conclusão do serviço.
-    Dono do Pet: Acompanha o serviço em tempo real via GPS, especialmente em casos de passeios e entregas, e pode interagir com o prestador através do chat da plataforma.
-    Sistema da Plataforma: Facilita a comunicação e a transparência, atualizando o status do serviço e permitindo o acompanhamento em tempo real para o dono do pet.
+| **Nome da Tarefa**                        | **Execução e Acompanhamento do Serviço** |
+|-------------------------------------------|------------------------------------------|
+| **Dados de Entrada**                      | Detalhes do serviço (tipo, horário, localização), informações do pet. |
+| **Detalhamento da Tarefa**                | - O prestador executa o serviço conforme o agendado.<br>- Mantém o sistema atualizado sobre o progresso e a conclusão do serviço.<br>- O dono do pet acompanha o serviço em tempo real via GPS e pode interagir com o prestador através do chat da plataforma.<br>- O sistema facilita a comunicação e a transparência. |
+| **Dados de Saída**                        | Serviço concluído e status atualizado. |
 
 ## 4. Pagamento e Recebimento de Serviços
 
@@ -41,9 +45,11 @@ Processamento de pagamentos seguros e eficientes, com transferência dos valores
 
 Interações:
 
-    Dono do Pet: Realiza o pagamento do serviço diretamente na plataforma, garantindo segurança na transação.
-    Sistema de Pagamento: Processa a transação, aplica a taxa de 15% da plataforma e repassa o valor restante ao prestador de serviços.
-    Prestador de Serviços: Recebe o pagamento na sua conta cadastrada após a conclusão do serviço e a dedução da taxa de serviço da plataforma.
+| **Nome da Tarefa**                        | **Pagamento e Recebimento de Serviços** |
+|-------------------------------------------|-----------------------------------------|
+| **Dados de Entrada**                      | Pagamento do serviço realizado pelo dono do pet na plataforma. |
+| **Detalhamento da Tarefa**                | - O sistema de pagamento processa a transação.<br>- Aplica a taxa de 15% da plataforma.<br>- Repassa o valor restante ao prestador de serviços. |
+| **Dados de Saída**                        | Prestador de Serviços recebe o pagamento após a dedução da taxa de serviço da plataforma. |
 
 ## 5. Avaliação e Feedback
 
@@ -52,9 +58,11 @@ Processo de avaliação dos serviços prestados, permitindo melhorias contínuas
 
 Interações:
 
-    Dono do Pet: Avalia o serviço e fornece feedback através da plataforma após a conclusão do serviço. Caso a nota seja diferente de 5, o sistema solicita uma justificativa obrigatória.
-    Prestador de Serviços: Recebe notificações sobre novas avaliações e feedbacks e pode visualizar essas informações para aprimorar seus serviços.
-    Sistema da Plataforma: Armazena as avaliações e feedbacks, disponibilizando-os para outros usuários e prestadores de serviços, promovendo transparência e qualidade.
+| **Nome da Tarefa**                        | **Avaliação e Feedback** |
+|-------------------------------------------|--------------------------|
+| **Dados de Entrada**                      | Avaliação do serviço e feedback fornecido pelo dono do pet. |
+| **Detalhamento da Tarefa**                | - O dono do pet avalia o serviço e fornece feedback.<br>- Caso a nota seja diferente de 5, o sistema solicita uma justificativa obrigatória.<br>- O prestador de serviços recebe notificações sobre novas avaliações e feedbacks e pode visualizar essas informações.<br>- O sistema armazena as avaliações e disponibiliza para outros usuários e prestadores de serviços. |
+| **Dados de Saída**                        | Avaliações e feedbacks armazenados e disponibilizados. |
 
 ## 6. Suporte ao Cliente e Prestador de Serviços
 
@@ -63,6 +71,9 @@ Fornecimento de suporte técnico e de atendimento para donos de pets e prestador
 
 Interações:
 
-    Dono do Pet e Prestador de Serviços: Podem contatar o suporte através da plataforma para resolver problemas ou esclarecer dúvidas.
-    Equipe de Suporte: Oferece assistência e soluções para garantir a satisfação dos clientes e o bom funcionamento da plataforma.
+| **Nome da Tarefa**                        | **Suporte ao Cliente e Prestador de Serviços** |
+|-------------------------------------------|-------------------------------------------------|
+| **Dados de Entrada**                      | Problemas ou dúvidas reportados por donos de pets e prestadores de serviços. |
+| **Detalhamento da Tarefa**                | - Donos de pets e prestadores de serviços contatam o suporte.<br>- A equipe de suporte oferece assistência e soluções. |
+| **Dados de Saída**                        | Problemas resolvidos e dúvidas esclarecidas. |
 

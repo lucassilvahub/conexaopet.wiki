@@ -1,5 +1,3 @@
-# Entendendo o Negócio do Projeto
-
 O projeto "Conexão Pet" está inserido no mercado de produtos e serviços para animais de estimação, que inclui cuidados como banho, tosa, passeios, e fornecimento de ração. Este é um setor que tem demonstrado crescimento contínuo nos últimos anos, movido por uma tendência de humanização dos pets, onde os donos buscam oferecer o melhor cuidado possível aos seus animais. De acordo com diversas pesquisas de mercado, a indústria pet é uma das que mais cresce no mundo, especialmente em grandes centros urbanos, onde há uma alta concentração de donos de animais que possuem uma rotina ocupada.
 ## Problemas a Serem Resolvidos:
 - Fragmentação dos Serviços: Atualmente, muitos donos de pets precisam utilizar diferentes plataformas ou fazer pesquisas extensas para encontrar serviços confiáveis de banho, tosa, passeios e entrega de ração. Esta fragmentação cria uma experiência de usuário ineficiente e aumenta a frustração ao buscar o melhor serviço para seus pets.

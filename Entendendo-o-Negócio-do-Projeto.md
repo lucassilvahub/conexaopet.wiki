@@ -1,0 +1,12 @@
+# Entendendo o Negócio do Projeto
+
+O projeto "Conexão Pet" está inserido no mercado de produtos e serviços para animais de estimação, que inclui cuidados como banho, tosa, passeios, e fornecimento de ração. Este é um setor que tem demonstrado crescimento contínuo nos últimos anos, movido por uma tendência de humanização dos pets, onde os donos buscam oferecer o melhor cuidado possível aos seus animais. De acordo com diversas pesquisas de mercado, a indústria pet é uma das que mais cresce no mundo, especialmente em grandes centros urbanos, onde há uma alta concentração de donos de animais que possuem uma rotina ocupada.
+## Problemas a Serem Resolvidos:
+- Fragmentação dos Serviços: Atualmente, muitos donos de pets precisam utilizar diferentes plataformas ou fazer pesquisas extensas para encontrar serviços confiáveis de banho, tosa, passeios e entrega de ração. Esta fragmentação cria uma experiência de usuário ineficiente e aumenta a frustração ao buscar o melhor serviço para seus pets.
+- Falta de Confiança e Transparência: A falta de avaliações consolidadas e de um sistema seguro de contratação pode gerar desconfiança por parte dos clientes. Muitos donos de pets hesitam em confiar seus animais a prestadores de serviços desconhecidos, especialmente para atividades que envolvem levar o animal para fora de casa, como passeios.
+- Logística Complicada: Para muitos donos de pets, organizar o transporte para levar seus animais até uma loja de banho e tosa, ou agendar passeios e entregas de ração em horários que se encaixem em suas rotinas ocupadas, é uma tarefa complexa. Não há uma solução integrada que ofereça todos esses serviços de forma conveniente.
+
+## Vantagens a Serem Adquiridas ou Desenvolvidas:
+- Conveniência e Centralização: O Conexão Pet reúne todos esses serviços em uma única plataforma. Aqui, o dono do pet pode agendar e pagar por tudo no mesmo lugar, de forma fácil e prática. Isso simplifica muito o cuidado com os animais.
+- Segurança e Confiança: Com sistemas de avaliação e verificação dos prestadores de serviços, além de um sistema de pagamento seguro, o Conexão Pet cria um ambiente de confiança. Os donos podem ver avaliações de outros clientes e saber que estão escolhendo prestadores confiáveis.
+- Melhoria na Experiência do Usuário: Nossa plataforma integra funções como rastreamento via GPS para passeios e entregas, além de um sistema fácil de agendamento e pagamento. Com isso, garantimos uma experiência melhor para o usuário, incentivando a fidelidade através de pontos e descontos.

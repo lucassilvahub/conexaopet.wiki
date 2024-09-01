@@ -5,3 +5,9 @@ Conexão Pet é uma plataforma inovadora que conecta donos de pets a prestadores
 Para acessar todas as informações desse projeto navegue pela barra lateral para encontrar os documentos.
 Documentos presentes nesse repositório: 
 - Fluxo de Processos de Negócios
+
+### Integrantes
+
+- Lucas Rebouças Silva R.A. 22.122.048-6
+- Victor Caldeira Iak R.A. 22.122.057-7
+- Vinícius Saidi de Araújo R.A. 22.122.064-3

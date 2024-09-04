@@ -14,3 +14,7 @@
 
 ### Avaliação e Feedback
 ![Avaliação e feedback](https://github.com/user-attachments/assets/72c91af1-1487-4f6c-b22f-a09aa7eee1e3)
+
+### Suporte ao Cliente e Prestador de Serviços
+![WhatsApp Image 2024-09-04 at 17 16 07](https://github.com/user-attachments/assets/85353a68-3309-4c27-9f37-dc2c25d3c445)
+

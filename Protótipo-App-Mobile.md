@@ -83,6 +83,21 @@
 ![Cadastro de Usuário](https://github.com/user-attachments/assets/b922eb63-1161-4b2e-8b8c-3352b2715162)
 <br>
 
+## Informações Extras
+![Informações Extras](https://github.com/user-attachments/assets/9917965b-37e0-45f0-a6e2-1dac736d8ea1)
+<br>
+
+## Cadastro de Prestador de Serviços
+![Cadastro de Prestador de Serviços](https://github.com/user-attachments/assets/a3303619-b337-46cc-8f7a-a1a422b1849d)
+<br>
+
+## Informações Extras do Prestador de Serviços
+![Informações Extras do Prestador de Serviços](https://github.com/user-attachments/assets/77eca0f5-f46e-42e7-bedb-acdf909c1852)
+<br>
+
+## Código de Validação
+![Código de Validação](https://github.com/user-attachments/assets/01e98af0-00c3-47be-a056-839a6d962a86)
+<br>
 
 
 
